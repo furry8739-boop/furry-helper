@@ -1,0 +1,1 @@
+window.mk=(id,name,icon,a)=>{let s='';return{id,name,icon,rules:a.map(x=>typeof x=='string'?(s=x,null):{id:x[0],t:x[1],p:x[2],n:x[3],sec:s}).filter(Boolean).map((r,i,arr)=>{if(i&&arr[i-1].sec==r.sec)r.sec=undefined;return r})}};

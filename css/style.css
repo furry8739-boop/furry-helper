@@ -33,3 +33,7 @@ aside{background:rgba(20,25,35,.82);backdrop-filter:blur(8px)}header{background:
 .det{padding:2px 14px 12px 68px;border-top:1px dashed var(--b);margin:0 12px;padding-left:56px;color:#c4cada}.det p{margin:8px 0}.det b{color:var(--t)}
 .det .btns{display:flex;gap:8px;margin-top:10px}.det button{background:#1e2533;color:var(--t);border:1px solid var(--b);border-radius:8px;padding:6px 12px;cursor:pointer;font:inherit}.det button:hover{border-color:var(--a)}
 .card q{color:var(--m);font-style:italic}
+
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}.tc{background:rgba(23,28,38,.8);border:1px solid var(--b);border-radius:10px;padding:12px;cursor:pointer;display:flex;flex-direction:column;gap:6px}
+.tc:hover{border-color:var(--a)}.tc.copied{background:#1a2b22}.tc p{margin:0;color:#c4cada;flex:1}.tc input,.tc textarea{background:#10141c;border:1px solid var(--b);color:var(--t);border-radius:6px;padding:7px;font:inherit}.tc textarea{min-height:110px}
+.tc .btns{display:flex;gap:6px}.tc button{background:#1e2533;color:var(--t);border:1px solid var(--b);border-radius:6px;padding:5px 10px;cursor:pointer}
