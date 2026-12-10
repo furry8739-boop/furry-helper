@@ -26,3 +26,5 @@ document.addEventListener('click',e=>{
 $('#q').addEventListener('input',()=>{if(cur=='ask'||cur=='tpl')cur=BLOCKS[0].id;nav();render()});
 document.addEventListener('keydown',e=>{if(e.ctrlKey&&e.key=='k'){e.preventDefault();$('#q').focus()}});
 nav();render();
+
+document.addEventListener('click',e=>{if(e.target.closest('#burger'))document.body.classList.toggle('nav');else if(e.target.closest('[data-b]')||e.target.id=='scrim')document.body.classList.remove('nav')});

@@ -37,3 +37,23 @@ aside{background:rgba(20,25,35,.82);backdrop-filter:blur(8px)}header{background:
 .tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}.tc{background:rgba(23,28,38,.8);border:1px solid var(--b);border-radius:10px;padding:12px;cursor:pointer;display:flex;flex-direction:column;gap:6px}
 .tc:hover{border-color:var(--a)}.tc.copied{background:#1a2b22}.tc p{margin:0;color:#c4cada;flex:1}.tc input,.tc textarea{background:#10141c;border:1px solid var(--b);color:var(--t);border-radius:6px;padding:7px;font:inherit}.tc textarea{min-height:110px}
 .tc .btns{display:flex;gap:6px}.tc button{background:#1e2533;color:var(--t);border:1px solid var(--b);border-radius:6px;padding:5px 10px;cursor:pointer}
+
+#burger{display:none;background:var(--p);border:1px solid var(--b);color:var(--t);border-radius:10px;width:44px;height:44px;font-size:20px;cursor:pointer;flex:none}
+#scrim{display:none}
+@media(max-width:760px){
+ body{height:100dvh}
+ #burger{display:block}
+ aside{position:fixed;z-index:30;top:0;bottom:0;left:0;width:min(82vw,300px)!important;transform:translateX(-105%);transition:transform .25s;padding-top:max(14px,env(safe-area-inset-top))}
+ body.nav aside{transform:none}
+ body.nav #scrim{display:block;position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:20}
+ .logo,.hint{display:block!important}nav small{display:inline!important}
+ nav button,.nav-ask{padding:12px;font-size:15px}
+ header{padding:10px 12px;padding-top:max(10px,env(safe-area-inset-top));gap:8px}#cnt{display:none}
+ #q,.askbar input,.askbar textarea,.tc input,.tc textarea{font-size:16px}
+ section{padding:12px 12px max(16px,env(safe-area-inset-bottom))}
+ .chips{flex-wrap:nowrap;overflow-x:auto;margin-right:-12px;padding-bottom:4px;scrollbar-width:none}.chips span{white-space:nowrap;padding:7px 14px}
+ .rh{padding:12px 10px;gap:8px}.rule .id{min-width:40px;font-size:13px}.rh i{font-size:24px;padding-left:6px}
+ .det{padding:2px 10px 12px;margin:0 10px}.det .btns button,.tc .btns button{padding:10px 14px;flex:1}
+ .tgrid{grid-template-columns:1fr}
+ .m,.card{max-width:100%}.askbar{grid-template-columns:1fr}.askbar input{grid-column:auto}.askbar button{padding:12px}.askbar textarea{height:84px}
+}
