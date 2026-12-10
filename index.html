@@ -1,0 +1,11 @@
+<!doctype html><html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Verba Admin Panel</title><link rel="stylesheet" href="css/style.css"></head><body>
+<aside id="side"><div class="logo">⚙ VERBA<b>ADMIN</b></div><nav id="nav"></nav>
+<button class="nav-ask" data-b="ask">🤖 Ask · ШІ-помічник</button>
+<div class="hint">Ctrl+K — пошук<br>Клік по правилу — копіювати</div></aside>
+<main><header><input id="q" placeholder="Пошук по всіх правилах: догана, афк, /gov, TK, 3.4.5 …" autofocus><span id="cnt"></span></header>
+<section id="rules"></section>
+<section id="ask" hidden><div id="chat"></div>
+<div class="askbar"><input id="key" type="password" placeholder="Groq API key (gsk_…)"><textarea id="msg" placeholder="Опиши ситуацію простими словами. Напр.: Я ГС, мій слідкуючий видав лідеру догану…"></textarea><button id="send">Надіслати</button></div></section></main>
+<script src="data/rules-adm.js"></script><script src="data/rules-memo.js"></script><script src="data/rules-rep.js"></script><script src="data/rules-no.js"></script><script src="data/rules-gov.js"></script><script src="data/rules-srv.js"></script>
+<script src="js/app.js"></script><script src="js/ai.js"></script></body></html>
